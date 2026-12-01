@@ -17,7 +17,7 @@ require (
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/google/go-cmp v0.7.0
 	github.com/kayac/go-config v0.7.0
-	github.com/labstack/echo/v4 v4.16.4
+	github.com/labstack/echo/v4 v4.16.6
 	github.com/samber/lo v1.53.0
 	github.com/winebarrel/cronplan v1.10.1
 	golang.org/x/sync v0.25.0
