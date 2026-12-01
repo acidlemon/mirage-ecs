@@ -19,14 +19,14 @@ require (
 	github.com/kayac/go-config v0.7.0
 	github.com/labstack/echo/v4 v4.16.4
 	github.com/samber/lo v1.53.0
-	github.com/winebarrel/cronplan v1.10.1
+	github.com/winebarrel/cronplan v1.10.5
 	golang.org/x/sync v0.25.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
 	github.com/BurntSushi/toml v1.3.2 // indirect
-	github.com/alecthomas/participle/v2 v2.1.0 // indirect
+	github.com/alecthomas/participle/v2 v2.1.1 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.14 // indirect
 	github.com/aws/aws-sdk-go-v2/credentials v1.19.30 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.18.31 // indirect
